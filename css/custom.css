@@ -100,7 +100,7 @@
    (Dec 2026, round 2 - the white headline washed out on the bright
    crowd photo). Gradient is layered over the photo, as in the preview. */
 .intro {
-  background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.75) 50%, rgba(0,0,0,.62) 100%), url(../img/crowd4.jpg) no-repeat bottom center scroll;
+  background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.55) 50%, rgba(0,0,0,.42) 100%), url(../img/crowd4.jpg) no-repeat bottom center scroll;
   background-color: #000;
   -webkit-background-size: cover;
   -moz-background-size: cover;
