@@ -31,7 +31,7 @@ force-https: True
 lang: "en"
 author: "David Frank"
 title: "David Frank Magic"
-description: "The entertainment your guests will remember. Close-up magic and mentalism for weddings, bar mitzvahs, cocktail parties, corporate events, and galas in New York City."
+description: "The entertainment your guests will remember. Walk-around close-up magic and mentalism for corporate events, weddings, bar & bat mitzvahs, and galas in New York City."
 keywords: "David Frank, magic, NY, New York, magician, party, parties, entertainment"
 favicon: "/img/acespades.jpg"
 404-img: "/img/david.jpg"
@@ -148,9 +148,10 @@ social:
 # Sections shown in the index page
 
 pages_list:
-  Trusted By: 'affiliates'
+  Select Clientele: 'affiliates'
   Watch: 'video'
   About: 'about'
+  Why Hosts Book David: 'why'
   Services: 'services'
   Testimonials: 'testimonials'
   Images: 'gallery'
