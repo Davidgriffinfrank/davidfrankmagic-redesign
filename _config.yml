@@ -57,7 +57,6 @@ start-delay: 200
 delete-delay: 5000
 lines: # You can add HTML Tags in the Text
   - text: "David Frank Magic"
-  - text: "The entertainment your guests will remember."
 
 me-img: "/img/david.jpg"
 
