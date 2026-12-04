@@ -31,7 +31,7 @@ force-https: True
 lang: "en"
 author: "David Frank"
 title: "David Frank Magic"
-description: "Personal website of David Frank, a NY-based magician."
+description: "The entertainment your guests will remember. Close-up magic and mentalism for weddings, bar mitzvahs, cocktail parties, corporate events, and galas in New York City."
 keywords: "David Frank, magic, NY, New York, magician, party, parties, entertainment"
 favicon: "/img/acespades.jpg"
 404-img: "/img/david.jpg"
@@ -57,6 +57,7 @@ start-delay: 200
 delete-delay: 5000
 lines: # You can add HTML Tags in the Text
   - text: "David Frank Magic"
+  - text: "The entertainment your guests will remember."
 
 me-img: "/img/david.jpg"
 
@@ -148,11 +149,12 @@ social:
 # Sections shown in the index page
 
 pages_list:
+  Trusted By: 'affiliates'
+  Watch: 'video'
   About: 'about'
-  Images: 'gallery'
-  Affiliates: 'affiliates'
-  Testimonials: 'testimonials'
   Services: 'services'
+  Testimonials: 'testimonials'
+  Images: 'gallery'
   Book Now: 'contact'
 
 # Exclusion list from the generated _site
