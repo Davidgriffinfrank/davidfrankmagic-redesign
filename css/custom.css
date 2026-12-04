@@ -1,0 +1,97 @@
+/* Formatting overrides for David Frank Magic - December 2026.
+   Loaded after grayscale.css. Keeps the Grayscale theme and only
+   fixes the layout problems found on the live site. */
+
+/* 1. Tighter, even spacing between sections (was ~200-250px each) */
+.content-section { margin-top: 45px; padding-top: 45px; }
+@media (min-width: 767px) {
+  .content-section { margin-top: 45px; padding-top: 45px; }
+}
+
+/* 2. Section headings: cyan underline accent */
+.content-section h2 {
+  padding-bottom: 12px;
+  margin-bottom: 28px;
+  border-bottom: 2px solid #00cdff;
+}
+
+/* 3. Hero tagline in cyan */
+.intro h2 { color: #00cdff; }
+
+/* 4. Navigation: clean sans font (not the distressed Ultra slab),
+   tighter links so all 9 items fit on one row */
+.navbar-custom {
+  font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.navbar-custom .navbar-brand { letter-spacing: 1px; }
+@media (min-width: 768px) {
+  .navbar-custom .nav li a { padding: 15px 9px; font-size: 13px; letter-spacing: 0; }
+  .navbar-custom .navbar-brand { padding: 15px 9px; font-size: 17px; }
+}
+
+/* 5. Client logos in rows, not a vertical stack.
+   grayscale.css forces every section image to display:block;
+   these rules override that for the logo grids only. */
+#affiliates .logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+#affiliates .logo-grid img {
+  display: inline-block !important;
+  width: auto !important;
+  margin: 0 !important;
+  border: none !important;
+}
+#affiliates .also-label {
+  text-align: center;
+  text-transform: uppercase;
+  font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: 1px;
+  font-size: 14px;
+  color: #aaa;
+  margin: 0 0 20px;
+}
+
+/* 6. Services: three cards in a row on desktop */
+.services-grid { display: flex; flex-wrap: wrap; gap: 24px; }
+.service-card {
+  flex: 1 1 280px;
+  border: 1px solid rgba(0, 205, 255, .4);
+  background: rgba(255, 255, 255, .03);
+  padding: 28px;
+}
+.service-card h4 { color: #00cdff; margin-bottom: 12px; }
+.service-card p { margin-bottom: 0; }
+
+/* 7. Testimonials: cards with cyan stars */
+.testimonials-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+@media (min-width: 768px) {
+  .testimonials-grid { grid-template-columns: 1fr 1fr; }
+}
+.testimonial-card {
+  border: 1px solid rgba(255, 255, 255, .2);
+  background: rgba(255, 255, 255, .03);
+  padding: 28px;
+}
+.testimonial-card .stars {
+  color: #00cdff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 12px;
+}
+.testimonial-card p { margin-bottom: 10px; }
+.testimonial-card .attribution { color: #aaa; margin-bottom: 0; }
+
+/* 8. FAQ: dividers between questions */
+.faq-item { border-bottom: 1px solid rgba(255, 255, 255, .2); padding: 22px 0; }
+.faq-item:first-child { border-top: 1px solid rgba(255, 255, 255, .2); }
+.faq-item p { margin-bottom: 6px; }
+.faq-item p:last-child { margin-bottom: 0; }
+
+/* 9. Why Hosts Book David: cyan bullet markers */
+#why ul li::marker { color: #00cdff; }
