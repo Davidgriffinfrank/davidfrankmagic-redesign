@@ -95,3 +95,26 @@
 
 /* 9. Why Hosts Book David: cyan bullet markers */
 #why ul li::marker { color: #00cdff; }
+
+/* 10. Hero readability: dark overlay over the photo + text shadows
+   (Dec 2026, round 2 - the white headline washed out on the bright
+   crowd photo). Gradient is layered over the photo, as in the preview. */
+.intro {
+  background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.75) 50%, rgba(0,0,0,.62) 100%), url(../img/crowd4.jpg) no-repeat bottom center scroll;
+  background-color: #000;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  background-size: cover;
+  -o-background-size: cover;
+}
+.intro .intro-body h1,
+.intro .intro-body h2,
+.intro .intro-body p {
+  text-shadow: 0 2px 12px rgba(0,0,0,.9), 0 0 4px rgba(0,0,0,.8);
+}
+
+/* 11. One sans family: Montserrat for all headings (was Ubuntu-first,
+   while the nav/buttons already rendered Montserrat). Body stays Georgia. */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
