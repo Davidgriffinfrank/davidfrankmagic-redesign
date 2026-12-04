@@ -47,6 +47,85 @@
 
   {% include syntax-highlight.html %}
 
+  <!-- Structured data (JSON-LD) for Google and AI search. Invisible to visitors. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EntertainmentBusiness",
+  "name": "David Frank Magic",
+  "description": "The entertainment your guests will remember. Walk-around close-up magic and mentalism for corporate events, weddings, bar & bat mitzvahs, and galas in New York City.",
+  "url": "https://davidfrankmagic.com",
+  "telephone": "+1-516-368-5400",
+  "email": "dgf@davidfrankmagic.com",
+  "areaServed": [
+    "New York City",
+    "Long Island",
+    "Westchester County",
+    "Connecticut",
+    "New Jersey"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/davidfrankmagic/",
+    "https://www.google.com/maps/search/?api=1&query=David+Frank+Magic"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "8"
+  }
+}
+  </script>
+  {% if page.section-type == "index" %}
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How far in advance should I book?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Corporate holiday dates and spring and fall wedding Saturdays often book 3-6 months out, so the earlier the better. That said, always ask — if he has your date open, it's yours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long is a performance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most walk-around performances run 1-4 hours, scaled to your guest count. He'll recommend the right length so every guest gets to experience the magic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you travel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. David is based in the New York City area and regularly performs across Long Island, Connecticut, New Jersey, and Westchester. For events further afield, he'll quote you with travel included — no surprises."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need anything from us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing. No stage, no sound system, no setup, and no special space. David arrives early, reads the room, and works it exactly as it is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you customize the magic for our company or theme?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Brand messages, logos, and event themes can all be woven into the performance. Just mention it when you reach out, and he'll build it in."
+      }
+    }
+  ]
+}
+  </script>
+  {% endif %}
+
 </head>
 
 <!-- HEAD End -->
