@@ -118,3 +118,28 @@
 h1, h2, h3, h4, h5, h6 {
   font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
+
+/* 12. Hero alignment: left-aligned to match the approved preview.
+   The Grayscale theme centres the hero (.intro text-align:center) and
+   narrows it in an offset Bootstrap column; the preview left-aligns it
+   in a full-width container. Also copies the preview's tagline/subline
+   line breaks (22em / 34em). */
+.intro,
+.intro .intro-body {
+  text-align: left;
+}
+.intro .col-md-12 {
+  padding-left: 0;
+  padding-right: 0;
+}
+.intro .img-me {
+  display: block;
+  margin-left: 0;
+  margin-right: 0;
+}
+.intro h2 {
+  max-width: 22em;
+}
+.intro .intro-sub {
+  max-width: 34em;
+}
