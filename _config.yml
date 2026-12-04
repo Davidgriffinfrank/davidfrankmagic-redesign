@@ -155,6 +155,7 @@ pages_list:
   Services: 'services'
   Testimonials: 'testimonials'
   Images: 'gallery'
+  FAQ: 'faq'
   Book Now: 'contact'
 
 # Exclusion list from the generated _site
